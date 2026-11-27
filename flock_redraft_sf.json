@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T05:54:11Z",
+  "updated": "2026-11-27T05:47:41Z",
   "players": [
     {
       "fantasyCalcId": 9821,
@@ -498,18 +498,10 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 12578,
-      "name": "Colston Loveland",
-      "position": "TE",
-      "rank": 64,
-      "positionRank": 5,
-      "tier": 1
-    },
-    {
       "fantasyCalcId": 6813,
       "name": "Garrett Wilson",
       "position": "WR",
-      "rank": 65,
+      "rank": 64,
       "positionRank": 22,
       "tier": 1
     },
@@ -517,7 +509,7 @@
       "fantasyCalcId": 12603,
       "name": "Cam Ward",
       "position": "QB",
-      "rank": 66,
+      "rank": 65,
       "positionRank": 17,
       "tier": 1
     },
@@ -525,7 +517,7 @@
       "fantasyCalcId": 11740,
       "name": "J.J. McCarthy",
       "position": "QB",
-      "rank": 67,
+      "rank": 66,
       "positionRank": 18,
       "tier": 1
     },
@@ -533,7 +525,7 @@
       "fantasyCalcId": 11739,
       "name": "Michael Penix",
       "position": "QB",
-      "rank": 68,
+      "rank": 67,
       "positionRank": 19,
       "tier": 1
     },
@@ -541,7 +533,7 @@
       "fantasyCalcId": 715,
       "name": "Aaron Rodgers",
       "position": "QB",
-      "rank": 69,
+      "rank": 68,
       "positionRank": 20,
       "tier": 1
     },
@@ -549,8 +541,16 @@
       "fantasyCalcId": 6635,
       "name": "DeVonta Smith",
       "position": "WR",
-      "rank": 70,
+      "rank": 69,
       "positionRank": 23,
+      "tier": 1
+    },
+    {
+      "fantasyCalcId": 12578,
+      "name": "Colston Loveland",
+      "position": "TE",
+      "rank": 70,
+      "positionRank": 5,
       "tier": 1
     },
     {
@@ -634,19 +634,19 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 9921,
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "rank": 85,
-      "positionRank": 26,
-      "tier": 1
-    },
-    {
       "fantasyCalcId": 12659,
       "name": "Harold Fannin",
       "position": "TE",
-      "rank": 86,
+      "rank": 85,
       "positionRank": 6,
+      "tier": 1
+    },
+    {
+      "fantasyCalcId": 9921,
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "rank": 86,
+      "positionRank": 26,
       "tier": 1
     },
     {
@@ -722,19 +722,19 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 9824,
-      "name": "Tucker Kraft",
-      "position": "TE",
-      "rank": 97,
-      "positionRank": 9,
-      "tier": 1
-    },
-    {
       "fantasyCalcId": 11783,
       "name": "Jalen Coker",
       "position": "WR",
-      "rank": 98,
+      "rank": 97,
       "positionRank": 35,
+      "tier": 1
+    },
+    {
+      "fantasyCalcId": 9824,
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "rank": 98,
+      "positionRank": 9,
       "tier": 1
     },
     {
@@ -866,19 +866,19 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 5,
-      "name": "Daniel Jones",
-      "position": "QB",
-      "rank": 125,
-      "positionRank": 31,
-      "tier": 1
-    },
-    {
       "fantasyCalcId": 12592,
       "name": "Tyler Warren",
       "position": "TE",
-      "rank": 126,
+      "rank": 124,
       "positionRank": 15,
+      "tier": 1
+    },
+    {
+      "fantasyCalcId": 5,
+      "name": "Daniel Jones",
+      "position": "QB",
+      "rank": 126,
+      "positionRank": 31,
       "tier": 1
     },
     {
@@ -1122,19 +1122,19 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 818,
-      "name": "Courtland Sutton",
-      "position": "WR",
-      "rank": 163,
-      "positionRank": 55,
-      "tier": 1
-    },
-    {
       "fantasyCalcId": 5467,
       "name": "Tyler Higbee",
       "position": "TE",
-      "rank": 164,
+      "rank": 163,
       "positionRank": 25,
+      "tier": 1
+    },
+    {
+      "fantasyCalcId": 818,
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "rank": 164,
+      "positionRank": 55,
       "tier": 1
     },
     {
