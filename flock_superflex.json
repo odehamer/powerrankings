@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:58:15Z",
+  "updated": "2026-12-09T08:29:38Z",
   "players": [
     {
       "fantasyCalcId": 9821,
@@ -50,16 +50,16 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 11737,
-      "name": "Malik Nabers",
+      "fantasyCalcId": 1527,
+      "name": "Amon-Ra St. Brown",
       "position": "WR",
       "rank": 7,
       "positionRank": 3,
       "tier": 2
     },
     {
-      "fantasyCalcId": 1527,
-      "name": "Amon-Ra St. Brown",
+      "fantasyCalcId": 11737,
+      "name": "Malik Nabers",
       "position": "WR",
       "rank": 8,
       "positionRank": 4,
@@ -90,19 +90,19 @@
       "tier": 2
     },
     {
-      "fantasyCalcId": 1749,
-      "name": "Kenneth Walker",
-      "position": "RB",
-      "rank": 12,
-      "positionRank": 3,
-      "tier": 2
-    },
-    {
       "fantasyCalcId": 1002,
       "name": "Joe Burrow",
       "position": "QB",
-      "rank": 13,
+      "rank": 12,
       "positionRank": 4,
+      "tier": 2
+    },
+    {
+      "fantasyCalcId": 1749,
+      "name": "Kenneth Walker",
+      "position": "RB",
+      "rank": 13,
+      "positionRank": 3,
       "tier": 2
     },
     {
@@ -154,34 +154,26 @@
       "tier": 3
     },
     {
-      "fantasyCalcId": 12672,
-      "name": "Matthew Golden",
-      "position": "WR",
+      "fantasyCalcId": 3101,
+      "name": "Lamar Jackson",
+      "position": "QB",
       "rank": 21,
       "positionRank": 8,
       "tier": 3
     },
     {
-      "fantasyCalcId": 3101,
-      "name": "Lamar Jackson",
-      "position": "QB",
+      "fantasyCalcId": 12672,
+      "name": "Matthew Golden",
+      "position": "WR",
       "rank": 22,
       "positionRank": 8,
-      "tier": 3
-    },
-    {
-      "fantasyCalcId": 880,
-      "name": "Patrick Mahomes",
-      "position": "QB",
-      "rank": 23,
-      "positionRank": 9,
       "tier": 3
     },
     {
       "fantasyCalcId": 182,
       "name": "James Cook",
       "position": "RB",
-      "rank": 24,
+      "rank": 23,
       "positionRank": 5,
       "tier": 3
     },
@@ -189,14 +181,22 @@
       "fantasyCalcId": 12612,
       "name": "Ashton Jeanty",
       "position": "RB",
-      "rank": 25,
+      "rank": 24,
       "positionRank": 6,
-      "tier": 4
+      "tier": 3
     },
     {
       "fantasyCalcId": 9930,
       "name": "Zay Flowers",
       "position": "WR",
+      "rank": 25,
+      "positionRank": 9,
+      "tier": 4
+    },
+    {
+      "fantasyCalcId": 880,
+      "name": "Patrick Mahomes",
+      "position": "QB",
       "rank": 26,
       "positionRank": 9,
       "tier": 4
@@ -221,7 +221,7 @@
       "fantasyCalcId": 11779,
       "name": "Bucky Irving",
       "position": "RB",
-      "rank": 29,
+      "rank": 30,
       "positionRank": 7,
       "tier": 4
     },
@@ -229,7 +229,7 @@
       "fantasyCalcId": 3651,
       "name": "Jordan Love",
       "position": "QB",
-      "rank": 30,
+      "rank": 31,
       "positionRank": 10,
       "tier": 4
     },
@@ -250,19 +250,19 @@
       "tier": 4
     },
     {
-      "fantasyCalcId": 12578,
-      "name": "Colston Loveland",
-      "position": "TE",
-      "rank": 34,
-      "positionRank": 3,
-      "tier": 4
-    },
-    {
       "fantasyCalcId": 12620,
       "name": "Bhayshul Tuten",
       "position": "RB",
-      "rank": 35,
+      "rank": 34,
       "positionRank": 8,
+      "tier": 4
+    },
+    {
+      "fantasyCalcId": 12578,
+      "name": "Colston Loveland",
+      "position": "TE",
+      "rank": 35,
+      "positionRank": 3,
       "tier": 4
     },
     {
@@ -322,12 +322,12 @@
       "tier": 5
     },
     {
-      "fantasyCalcId": 12686,
-      "name": "Tyler Shough",
+      "fantasyCalcId": 9944,
+      "name": "Bryce Young",
       "position": "QB",
-      "rank": 43,
-      "positionRank": 12,
-      "tier": 5
+      "rank": 45,
+      "positionRank": 13,
+      "tier": 6
     },
     {
       "fantasyCalcId": 6637,
@@ -338,18 +338,10 @@
       "tier": 6
     },
     {
-      "fantasyCalcId": 9944,
-      "name": "Bryce Young",
-      "position": "QB",
-      "rank": 47,
-      "positionRank": 15,
-      "tier": 6
-    },
-    {
       "fantasyCalcId": 6813,
       "name": "Garrett Wilson",
       "position": "WR",
-      "rank": 48,
+      "rank": 47,
       "positionRank": 21,
       "tier": 6
     },
@@ -357,32 +349,40 @@
       "fantasyCalcId": 12609,
       "name": "Jaxson Dart",
       "position": "QB",
-      "rank": 49,
-      "positionRank": 16,
+      "rank": 48,
+      "positionRank": 15,
       "tier": 6
     },
     {
       "fantasyCalcId": 9969,
       "name": "Devon Achane",
       "position": "RB",
-      "rank": 51,
-      "positionRank": 11,
+      "rank": 49,
+      "positionRank": 10,
       "tier": 6
     },
     {
       "fantasyCalcId": 8587,
       "name": "Jared Goff",
       "position": "QB",
-      "rank": 52,
-      "positionRank": 17,
+      "rank": 51,
+      "positionRank": 16,
       "tier": 6
     },
     {
       "fantasyCalcId": 5494,
       "name": "Christian McCaffrey",
       "position": "RB",
-      "rank": 53,
+      "rank": 52,
       "positionRank": 12,
+      "tier": 6
+    },
+    {
+      "fantasyCalcId": 12686,
+      "name": "Tyler Shough",
+      "position": "QB",
+      "rank": 53,
+      "positionRank": 17,
       "tier": 6
     },
     {
@@ -426,19 +426,19 @@
       "tier": 7
     },
     {
-      "fantasyCalcId": 7402,
-      "name": "Isaiah Likely",
-      "position": "TE",
-      "rank": 59,
-      "positionRank": 5,
-      "tier": 7
-    },
-    {
       "fantasyCalcId": 7315,
       "name": "Kyren Williams",
       "position": "RB",
-      "rank": 61,
+      "rank": 60,
       "positionRank": 15,
+      "tier": 7
+    },
+    {
+      "fantasyCalcId": 7402,
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "rank": 61,
+      "positionRank": 5,
       "tier": 7
     },
     {
@@ -466,8 +466,8 @@
       "tier": 7
     },
     {
-      "fantasyCalcId": 9843,
-      "name": "Sam LaPorta",
+      "fantasyCalcId": 12659,
+      "name": "Harold Fannin",
       "position": "TE",
       "rank": 66,
       "positionRank": 6,
@@ -482,10 +482,18 @@
       "tier": 7
     },
     {
+      "fantasyCalcId": 9843,
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "rank": 68,
+      "positionRank": 7,
+      "tier": 7
+    },
+    {
       "fantasyCalcId": 9929,
       "name": "Rashee Rice",
       "position": "WR",
-      "rank": 68,
+      "rank": 69,
       "positionRank": 26,
       "tier": 7
     },
@@ -493,7 +501,7 @@
       "fantasyCalcId": 1574,
       "name": "D'Andre Swift",
       "position": "RB",
-      "rank": 69,
+      "rank": 70,
       "positionRank": 18,
       "tier": 7
     },
@@ -501,7 +509,7 @@
       "fantasyCalcId": 12595,
       "name": "Emeka Egbuka",
       "position": "WR",
-      "rank": 70,
+      "rank": 71,
       "positionRank": 27,
       "tier": 7
     },
@@ -509,16 +517,8 @@
       "fantasyCalcId": 12632,
       "name": "Quinshon Judkins",
       "position": "RB",
-      "rank": 71,
+      "rank": 72,
       "positionRank": 19,
-      "tier": 7
-    },
-    {
-      "fantasyCalcId": 12659,
-      "name": "Harold Fannin",
-      "position": "TE",
-      "rank": 73,
-      "positionRank": 7,
       "tier": 7
     },
     {
@@ -554,19 +554,19 @@
       "tier": 7
     },
     {
-      "fantasyCalcId": 2737,
-      "name": "Baker Mayfield",
-      "position": "QB",
-      "rank": 78,
-      "positionRank": 21,
-      "tier": 7
-    },
-    {
       "fantasyCalcId": 11763,
       "name": "Rome Odunze",
       "position": "WR",
-      "rank": 80,
+      "rank": 79,
       "positionRank": 30,
+      "tier": 7
+    },
+    {
+      "fantasyCalcId": 2737,
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "rank": 80,
+      "positionRank": 21,
       "tier": 7
     },
     {
@@ -613,15 +613,23 @@
       "fantasyCalcId": 5421,
       "name": "Derrick Henry",
       "position": "RB",
-      "rank": 88,
+      "rank": 87,
       "positionRank": 25,
+      "tier": 7
+    },
+    {
+      "fantasyCalcId": 12603,
+      "name": "Cam Ward",
+      "position": "QB",
+      "rank": 88,
+      "positionRank": 22,
       "tier": 8
     },
     {
       "fantasyCalcId": 1409,
       "name": "Jaylen Waddle",
       "position": "WR",
-      "rank": 89,
+      "rank": 90,
       "positionRank": 34,
       "tier": 8
     },
@@ -629,32 +637,24 @@
       "fantasyCalcId": 3611,
       "name": "Matthew Stafford",
       "position": "QB",
-      "rank": 90,
-      "positionRank": 22,
-      "tier": 8
-    },
-    {
-      "fantasyCalcId": 12603,
-      "name": "Cam Ward",
-      "position": "QB",
       "rank": 91,
       "positionRank": 23,
-      "tier": 8
-    },
-    {
-      "fantasyCalcId": 8007,
-      "name": "Sam Darnold",
-      "position": "QB",
-      "rank": 92,
-      "positionRank": 24,
       "tier": 8
     },
     {
       "fantasyCalcId": 9936,
       "name": "Josh Downs",
       "position": "WR",
-      "rank": 93,
+      "rank": 92,
       "positionRank": 35,
+      "tier": 8
+    },
+    {
+      "fantasyCalcId": 8007,
+      "name": "Sam Darnold",
+      "position": "QB",
+      "rank": 93,
+      "positionRank": 24,
       "tier": 8
     },
     {
@@ -1138,19 +1138,19 @@
       "tier": 12
     },
     {
-      "fantasyCalcId": 6785,
-      "name": "Jake Ferguson",
-      "position": "TE",
-      "rank": 166,
-      "positionRank": 21,
-      "tier": 12
-    },
-    {
       "fantasyCalcId": 9831,
       "name": "Chris Rodriguez",
       "position": "RB",
-      "rank": 167,
+      "rank": 166,
       "positionRank": 48,
+      "tier": 12
+    },
+    {
+      "fantasyCalcId": 6785,
+      "name": "Jake Ferguson",
+      "position": "TE",
+      "rank": 167,
+      "positionRank": 21,
       "tier": 12
     },
     {
@@ -1530,19 +1530,19 @@
       "tier": 12
     },
     {
-      "fantasyCalcId": 4174,
-      "name": "Brian Robinson",
-      "position": "RB",
-      "rank": 227,
-      "positionRank": 63,
-      "tier": 12
-    },
-    {
       "fantasyCalcId": 9950,
       "name": "Tank Dell",
       "position": "WR",
-      "rank": 228,
+      "rank": 227,
       "positionRank": 94,
+      "tier": 12
+    },
+    {
+      "fantasyCalcId": 4174,
+      "name": "Brian Robinson",
+      "position": "RB",
+      "rank": 228,
+      "positionRank": 63,
       "tier": 12
     },
     {
@@ -1781,7 +1781,7 @@
       "fantasyCalcId": 11714,
       "name": "Ja'Tavion Sanders",
       "position": "TE",
-      "rank": 265,
+      "rank": 266,
       "positionRank": 42,
       "tier": 14
     },
@@ -1997,7 +1997,7 @@
       "fantasyCalcId": 2323,
       "name": "Joe Flacco",
       "position": "QB",
-      "rank": 298,
+      "rank": 299,
       "positionRank": 50,
       "tier": 15
     },
@@ -2194,24 +2194,24 @@
       "tier": 15
     },
     {
+      "fantasyCalcId": 11719,
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "rank": 334,
+      "positionRank": 57,
+      "tier": 15
+    },
+    {
       "fantasyCalcId": 12602,
       "name": "Savion Williams",
       "position": "WR",
-      "rank": 334,
+      "rank": 335,
       "positionRank": 125,
       "tier": 15
     },
     {
       "fantasyCalcId": 438,
       "name": "Jake Browning",
-      "position": "QB",
-      "rank": 335,
-      "positionRank": 57,
-      "tier": 15
-    },
-    {
-      "fantasyCalcId": 11719,
-      "name": "Spencer Rattler",
       "position": "QB",
       "rank": 336,
       "positionRank": 58,
@@ -2418,19 +2418,19 @@
       "tier": 17
     },
     {
-      "fantasyCalcId": 2752,
-      "name": "Daniel Bellinger",
-      "position": "TE",
-      "rank": 364,
-      "positionRank": 60,
-      "tier": 17
-    },
-    {
       "fantasyCalcId": 12658,
       "name": "Kalel Mullings",
       "position": "RB",
-      "rank": 365,
+      "rank": 364,
       "positionRank": 108,
+      "tier": 17
+    },
+    {
+      "fantasyCalcId": 2752,
+      "name": "Daniel Bellinger",
+      "position": "TE",
+      "rank": 365,
+      "positionRank": 60,
       "tier": 17
     },
     {
@@ -2442,19 +2442,19 @@
       "tier": 17
     },
     {
-      "fantasyCalcId": 11721,
-      "name": "Jordan Whittington",
-      "position": "WR",
-      "rank": 369,
-      "positionRank": 138,
-      "tier": 17
-    },
-    {
       "fantasyCalcId": 11170,
       "name": "Emari Demercado",
       "position": "RB",
-      "rank": 370,
+      "rank": 369,
       "positionRank": 110,
+      "tier": 17
+    },
+    {
+      "fantasyCalcId": 11721,
+      "name": "Jordan Whittington",
+      "position": "WR",
+      "rank": 370,
+      "positionRank": 138,
       "tier": 17
     },
     {
@@ -2538,19 +2538,19 @@
       "tier": 17
     },
     {
-      "fantasyCalcId": 12648,
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "rank": 382,
-      "positionRank": 67,
-      "tier": 17
-    },
-    {
       "fantasyCalcId": 12649,
       "name": "Xavier Restrepo",
       "position": "WR",
-      "rank": 383,
+      "rank": 382,
       "positionRank": 142,
+      "tier": 17
+    },
+    {
+      "fantasyCalcId": 12648,
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "rank": 383,
+      "positionRank": 67,
       "tier": 17
     },
     {
@@ -2562,16 +2562,16 @@
       "tier": 17
     },
     {
-      "fantasyCalcId": 12600,
-      "name": "Jimmy Horn Jr.",
+      "fantasyCalcId": 9867,
+      "name": "Jonathan Mingo",
       "position": "WR",
       "rank": 385,
       "positionRank": 144,
       "tier": 17
     },
     {
-      "fantasyCalcId": 9867,
-      "name": "Jonathan Mingo",
+      "fantasyCalcId": 12600,
+      "name": "Jimmy Horn Jr.",
       "position": "WR",
       "rank": 386,
       "positionRank": 145,
@@ -2613,8 +2613,8 @@
       "fantasyCalcId": 12604,
       "name": "Tai Felton",
       "position": "WR",
-      "rank": 392,
-      "positionRank": 150,
+      "rank": 393,
+      "positionRank": 151,
       "tier": 17
     },
     {
@@ -2730,19 +2730,19 @@
       "tier": 18
     },
     {
-      "fantasyCalcId": 11741,
-      "name": "Jaheim Bell",
-      "position": "TE",
-      "rank": 409,
-      "positionRank": 65,
-      "tier": 18
-    },
-    {
       "fantasyCalcId": 3759,
       "name": "Zay Jones",
       "position": "WR",
-      "rank": 410,
+      "rank": 409,
       "positionRank": 160,
+      "tier": 18
+    },
+    {
+      "fantasyCalcId": 11741,
+      "name": "Jaheim Bell",
+      "position": "TE",
+      "rank": 410,
+      "positionRank": 65,
       "tier": 18
     },
     {
@@ -2786,16 +2786,16 @@
       "tier": 18
     },
     {
-      "fantasyCalcId": 8015,
-      "name": "Mike Williams",
+      "fantasyCalcId": 11936,
+      "name": "Tahj Washington",
       "position": "WR",
       "rank": 416,
       "positionRank": 165,
       "tier": 18
     },
     {
-      "fantasyCalcId": 11936,
-      "name": "Tahj Washington",
+      "fantasyCalcId": 8015,
+      "name": "Mike Williams",
       "position": "WR",
       "rank": 417,
       "positionRank": 166,
