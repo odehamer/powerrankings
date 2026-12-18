@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:52:05Z",
+  "updated": "2026-12-18T03:08:10Z",
   "players": [
     {
       "fantasyCalcId": 9821,
@@ -10,17 +10,17 @@
       "tier": 1
     },
     {
-      "fantasyCalcId": 6170,
-      "name": "Josh Allen",
-      "position": "QB",
+      "fantasyCalcId": 9924,
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
       "rank": 2,
       "positionRank": 1,
       "tier": 1
     },
     {
-      "fantasyCalcId": 9924,
-      "name": "Jaxon Smith-Njigba",
-      "position": "WR",
+      "fantasyCalcId": 6170,
+      "name": "Josh Allen",
+      "position": "QB",
       "rank": 3,
       "positionRank": 1,
       "tier": 1
@@ -154,19 +154,19 @@
       "tier": 3
     },
     {
-      "fantasyCalcId": 1086,
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "rank": 22,
-      "positionRank": 7,
-      "tier": 3
-    },
-    {
       "fantasyCalcId": 12612,
       "name": "Ashton Jeanty",
       "position": "RB",
-      "rank": 23,
+      "rank": 22,
       "positionRank": 5,
+      "tier": 3
+    },
+    {
+      "fantasyCalcId": 1086,
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "rank": 23,
+      "positionRank": 7,
       "tier": 3
     },
     {
@@ -218,19 +218,19 @@
       "tier": 4
     },
     {
-      "fantasyCalcId": 11779,
-      "name": "Bucky Irving",
-      "position": "RB",
-      "rank": 30,
-      "positionRank": 7,
-      "tier": 4
-    },
-    {
       "fantasyCalcId": 9838,
       "name": "C.J. Stroud",
       "position": "QB",
-      "rank": 31,
+      "rank": 30,
       "positionRank": 11,
+      "tier": 4
+    },
+    {
+      "fantasyCalcId": 11779,
+      "name": "Bucky Irving",
+      "position": "RB",
+      "rank": 31,
+      "positionRank": 7,
       "tier": 4
     },
     {
@@ -298,10 +298,18 @@
       "tier": 5
     },
     {
+      "fantasyCalcId": 3046,
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "rank": 41,
+      "positionRank": 10,
+      "tier": 5
+    },
+    {
       "fantasyCalcId": 5531,
       "name": "Tee Higgins",
       "position": "WR",
-      "rank": 41,
+      "rank": 42,
       "positionRank": 17,
       "tier": 5
     },
@@ -309,16 +317,8 @@
       "fantasyCalcId": 1436,
       "name": "George Pickens",
       "position": "WR",
-      "rank": 42,
-      "positionRank": 18,
-      "tier": 5
-    },
-    {
-      "fantasyCalcId": 3046,
-      "name": "Jonathan Taylor",
-      "position": "RB",
       "rank": 43,
-      "positionRank": 10,
+      "positionRank": 18,
       "tier": 5
     },
     {

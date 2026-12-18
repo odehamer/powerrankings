@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:52:05Z",
+  "updated": "2026-12-18T03:08:11Z",
   "players": [
     {
       "fantasyCalcId": 9821,
@@ -77,7 +77,7 @@
       "fantasyCalcId": 11702,
       "name": "Brock Bowers",
       "position": "TE",
-      "rank": 10,
+      "rank": 11,
       "positionRank": 1,
       "tier": 2
     },
@@ -218,19 +218,19 @@
       "tier": 5
     },
     {
-      "fantasyCalcId": 9894,
-      "name": "Parker Washington",
-      "position": "WR",
-      "rank": 30,
-      "positionRank": 16,
-      "tier": 5
-    },
-    {
       "fantasyCalcId": 3046,
       "name": "Jonathan Taylor",
       "position": "RB",
-      "rank": 31,
+      "rank": 30,
       "positionRank": 10,
+      "tier": 5
+    },
+    {
+      "fantasyCalcId": 9894,
+      "name": "Parker Washington",
+      "position": "WR",
+      "rank": 31,
+      "positionRank": 16,
       "tier": 5
     },
     {
