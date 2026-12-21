@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:47:21Z",
+  "updated": "2026-12-21T03:02:37Z",
   "players": [
     {
       "fantasyCalcId": 9821,
@@ -434,16 +434,16 @@
       "tier": 8
     },
     {
-      "fantasyCalcId": 12595,
-      "name": "Emeka Egbuka",
+      "fantasyCalcId": 11766,
+      "name": "Ladd McConkey",
       "position": "WR",
       "rank": 61,
       "positionRank": 27,
       "tier": 8
     },
     {
-      "fantasyCalcId": 11766,
-      "name": "Ladd McConkey",
+      "fantasyCalcId": 12595,
+      "name": "Emeka Egbuka",
       "position": "WR",
       "rank": 62,
       "positionRank": 28,
@@ -786,19 +786,19 @@
       "tier": 11
     },
     {
-      "fantasyCalcId": 3214,
-      "name": "Stefon Diggs",
-      "position": "WR",
-      "rank": 115,
-      "positionRank": 48,
-      "tier": 11
-    },
-    {
       "fantasyCalcId": 3156,
       "name": "Travis Etienne",
       "position": "RB",
-      "rank": 116,
+      "rank": 115,
       "positionRank": 34,
+      "tier": 11
+    },
+    {
+      "fantasyCalcId": 3214,
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "rank": 116,
+      "positionRank": 48,
       "tier": 11
     },
     {
@@ -858,18 +858,18 @@
       "tier": 11
     },
     {
-      "fantasyCalcId": 4864,
-      "name": "Terry McLaurin",
+      "fantasyCalcId": 12634,
+      "name": "Pat Bryant",
       "position": "WR",
       "rank": 125,
       "positionRank": 53,
       "tier": 11
     },
     {
-      "fantasyCalcId": 12634,
-      "name": "Pat Bryant",
+      "fantasyCalcId": 4864,
+      "name": "Terry McLaurin",
       "position": "WR",
-      "rank": 127,
+      "rank": 126,
       "positionRank": 54,
       "tier": 11
     },
@@ -925,7 +925,7 @@
       "fantasyCalcId": 2495,
       "name": "Deebo Samuel",
       "position": "WR",
-      "rank": 135,
+      "rank": 136,
       "positionRank": 58,
       "tier": 11
     },
